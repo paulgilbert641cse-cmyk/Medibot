@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.env.*
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Node
+node_modules/
+.next/
+.npm
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Secrets and credentials
+.secrets/
+kaggle.json
+*.key
+*.pem
+
+# Large model artifacts (store in Git LFS or externally)
+models/
+*.pkl
+*.joblib
+*.model
+
+# Archives and backups
+archive/
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+*.log
+logs/
+
+# Build directories
+dist/
+build/
+out/
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation builds
+docs/_build/
+

@@ -1,0 +1,37 @@
+# disease_descriptions.py
+
+disease_info = {
+    # Common terms mapped to canonical disease entries
+    "Cough": {"group": "Respiratory", "description": "Cough is often a symptom of respiratory diseases such as Bronchitis. See Bronchitis for more details.", "treatment": "Rest, fluids, and medications as prescribed for underlying cause."},
+    "Headache": {"group": "Neurological", "description": "Headache can be a symptom of various conditions including Migraine. See Migraine for more details.", "treatment": "Pain relievers, preventive medications, and lifestyle adjustments."},
+    "Stomach ache": {"group": "Other", "description": "Stomach ache is commonly associated with Gastroenteritis. See Gastroenteritis for more details.", "treatment": "Hydration, rest, and medications if severe."},
+    "Fever": {"group": "Other", "description": "Fever is a common symptom in many infections such as Influenza and Dengue Fever. See respective diseases for more details.", "treatment": "Rest, fluids, and medications as needed."},
+    "Influenza": {"group": "Respiratory", "description": "Influenza is a viral infection that attacks the respiratory system.", "treatment": "Rest, fluids, and antiviral medications if prescribed."},
+    "Common Cold": {"group": "Respiratory", "description": "A viral infection causing sneezing, runny nose, and mild fever.", "treatment": "Rest, hydration, and over-the-counter cold medications."},
+    "Eczema": {"group": "Other", "description": "A condition causing itchy, inflamed skin.", "treatment": "Moisturizers, anti-inflammatory creams, and avoiding triggers."},
+    "Asthma": {"group": "Respiratory", "description": "Airways narrow and swell, causing difficulty breathing.", "treatment": "Inhalers, avoiding triggers, and medications as prescribed."},
+    "Hyperthyroidism": {"group": "Metabolic", "description": "Overactive thyroid producing excess hormones.", "treatment": "Medications, radioactive iodine therapy, or surgery."},
+    "Allergic Rhinitis": {"group": "Other", "description": "Allergic reaction causing sneezing, runny nose, and congestion.", "treatment": "Antihistamines, nasal sprays, and avoiding allergens."},
+    "Anxiety Disorders": {"group": "Neurological", "description": "Mental health disorders causing excessive anxiety and worry.", "treatment": "Therapy, counseling, and medications if needed."},
+    "Diabetes": {"group": "Metabolic", "description": "Chronic condition affecting blood sugar regulation.", "treatment": "Diet, exercise, and insulin or oral medications."},
+    "Gastroenteritis": {"group": "Other", "description": "Inflammation of the stomach and intestines causing vomiting and diarrhea.", "treatment": "Hydration, rest, and medications if severe."},
+    "Pancreatitis": {"group": "Metabolic", "description": "Inflammation of the pancreas causing abdominal pain.", "treatment": "Hospitalization, pain management, and dietary changes."},
+    "Rheumatoid Arthritis": {"group": "Other", "description": "Autoimmune disorder affecting joints.", "treatment": "Anti-inflammatory medications, physical therapy, and lifestyle changes."},
+    "Depression": {"group": "Neurological", "description": "Mental health disorder causing persistent sadness and lack of interest.", "treatment": "Therapy, counseling, and antidepressant medications."},
+    "Liver Cancer": {"group": "Other", "description": "Malignant tumor in the liver.", "treatment": "Surgery, chemotherapy, and targeted therapies."},
+    "Stroke": {"group": "Neurological", "description": "Interruption of blood flow to the brain causing tissue damage.", "treatment": "Emergency care, medications, and rehabilitation."},
+    "Urinary Tract Infection": {"group": "Other", "description": "Infection in the urinary system causing pain and frequent urination.", "treatment": "Antibiotics and hydration."},
+    "Dengue Fever": {"group": "Other", "description": "Viral infection spread by mosquitoes causing fever and body pain.", "treatment": "Rest, fluids, and medical supervision for severe cases."},
+    "Hepatitis": {"group": "Other", "description": "Inflammation of the liver caused by viruses or toxins.", "treatment": "Antiviral medications, lifestyle changes, and monitoring."},
+    "Kidney Cancer": {"group": "Other", "description": "Cancer affecting the kidneys.", "treatment": "Surgery, chemotherapy, and targeted therapy."},
+    "Migraine": {"group": "Neurological", "description": "Severe headaches often accompanied by nausea and sensitivity to light.", "treatment": "Pain relievers, preventive medications, and lifestyle adjustments."},
+    "Muscular Dystrophy": {"group": "Other", "description": "Group of genetic disorders causing muscle weakness.", "treatment": "Physical therapy, medications, and supportive care."},
+    "Sinusitis": {"group": "Respiratory", "description": "Inflammation of the sinuses causing congestion and pain.", "treatment": "Decongestants, nasal sprays, and antibiotics if bacterial."},
+    "Ulcerative Colitis": {"group": "Other", "description": "Chronic inflammation of the colon and rectum.", "treatment": "Anti-inflammatory medications and dietary management."},
+    "Bipolar Disorder": {"group": "Neurological", "description": "Mental disorder causing extreme mood swings.", "treatment": "Mood stabilizers, therapy, and lifestyle management."},
+    "Bronchitis": {"group": "Respiratory", "description": "Inflammation of the bronchial tubes causing cough.", "treatment": "Rest, fluids, and medications as prescribed."},
+    "Cerebral Palsy": {"group": "Neurological", "description": "Group of disorders affecting movement and posture.", "treatment": "Physical therapy, medications, and supportive care."},
+    "Colorectal Cancer": {"group": "Other", "description": "Cancer of the colon or rectum.", "treatment": "Surgery, chemotherapy, and targeted therapy."},
+    "Kidney Disease": {"group": "Other", "description": "Chronic condition affecting kidney function.", "treatment": "Medication, dialysis, and lifestyle management."},
+}
+# ...existing code...

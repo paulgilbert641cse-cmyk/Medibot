@@ -1,0 +1,68 @@
+"use client";
+
+import React, { useState, useRef, useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Card } from "@/components/ui/card";
+import { Stethoscope } from "lucide-react";
+
+interface Message {
+  id: string;
+  content: string;
+  isUser: boolean;
+  timestamp: string;
+}
+
+export default function MediBot() {
+  const [messages, setMessages] = useState<Message[]>([]);
+  const [inputValue, setInputValue] = useState("");
+  const messagesEndRef = useRef<HTMLDivElement | null>(null);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
+
+  const handleSendMessage = async (content: string) => {
+    if (!content.trim()) return;
+    const userMessage: Message = { id: Date.now().toString(), content: content.trim(), isUser: true, timestamp: new Date().toISOString() };
+    setMessages((m) => [...m, userMessage]);
+
+    // Minimal placeholder: echo back
+    setTimeout(() => {
+      setMessages((m) => [...m, { id: Date.now().toString(), content: `Echo: ${content}`, isUser: false, timestamp: new Date().toISOString() }]);
+    }, 400);
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    handleSendMessage(inputValue);
+    setInputValue("");
+  };
+
+  return (
+    <div className="flex h-screen bg-background">
+      <div className="w-80 p-4 bg-medical-blue/90 text-white">
+        <h1 className="text-2xl font-bold">MediBot</h1>
+        <p className="text-sm mt-2">Your AI health assistant</p>
+      </div>
+
+      <div className="flex-1 flex flex-col">
+        <div className="flex-1 overflow-y-auto p-4">
+          {messages.map((m) => (
+            <Card key={m.id} className={`p-3 mb-3 ${m.isUser ? "bg-medical-blue text-white" : "bg-white text-black"}`}>
+              <p>{m.content}</p>
+              <p className="text-xs text-muted">{new Date(m.timestamp).toLocaleTimeString()}</p>
+            </Card>
+          ))}
+          <div ref={messagesEndRef} />
+        </div>
+
+        <form onSubmit={handleSubmit} className="p-4 flex gap-2">
+          <Input ref={inputRef} value={inputValue} onChange={(e) => setInputValue((e.target as HTMLInputElement).value)} placeholder="Describe your symptoms..." />
+          <Button type="submit">Send</Button>
+        </form>
+      </div>
+    </div>
+  );
+}
